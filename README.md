@@ -1,6 +1,6 @@
 # tschaena.github.io
 
-The start page for my GitHub projects: <https://tschaena.github.io/>
+The start page for my open source projects: <https://tschaena.github.io/>
 
 Plain HTML and CSS, plus a small script for the video and the GIF. No framework,
 no build step, no external fonts, no tracking.
