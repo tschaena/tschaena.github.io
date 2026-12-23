@@ -108,6 +108,7 @@ a:hover { text-decoration-thickness: 2px; }
 .video:hover .play { text-decoration: underline; }
 
 /* GIF with a pause button */
+.video + .anim, .video-frame + .anim { margin-top: 1.5rem; }
 .anim button {
   margin-top: .6rem;
   padding: .45rem .9rem;

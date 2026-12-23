@@ -56,12 +56,9 @@ Video. `data-youtube` is the ID from the YouTube address:
 GIF: copy the `<div class="anim">` of Unruh Time. It needs a still picture as well,
 for visitors who prefer less motion. Convert a GIF over 2 MB to a short silent video.
 
+A project can have both, as Unruh Time does: first the video, then the GIF.
+
 Picture: just an `<img>` with `width`, `height` and `alt`.
-
-### Add the video for Unruh Time
-
-Save the preview picture as `media/unruh-time.jpg`. In the Unruh Time section, replace
-the `<div class="anim">` with the video block above and fill in the ID.
 
 ## Update the share picture
 
