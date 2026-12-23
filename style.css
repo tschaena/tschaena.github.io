@@ -65,7 +65,8 @@ a:hover { text-decoration-thickness: 2px; }
 .body p + p { margin-top: .9rem; }
 .facts { padding-top: .9rem; border-top: 2px solid; }
 .note { margin-top: .6rem; font-size: .9375rem; }
-.body .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.5rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 1.25rem; }
+.hint { margin-top: .75rem; }
 .button {
   padding: .8rem 1.4rem;
   background: var(--button);
