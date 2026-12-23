@@ -108,7 +108,7 @@ a:hover { text-decoration-thickness: 2px; }
 .video:hover .play { text-decoration: underline; }
 
 /* GIF with a pause button */
-.video + .anim, .video-frame + .anim { margin-top: 1.5rem; }
+.video + .anim, .video-frame + .anim { margin-top: 2.25rem; }
 .anim button {
   margin-top: .6rem;
   padding: .45rem .9rem;
@@ -146,6 +146,7 @@ a:hover { text-decoration-thickness: 2px; }
   background-color: #dde5ed;
 }
 .project.unruh-time h2 { font-weight: 300; }
+.unruh-time .video, .unruh-time .video-frame { box-shadow: 0 .5rem 1.75rem rgb(23 35 46 / .35), 0 1px 4px rgb(23 35 46 / .25); }
 .unruh-time .facts { border-top-width: 1px; }
 .unruh-time .button { border-radius: 4px; }
 
