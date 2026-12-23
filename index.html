@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan Hutter: projects on GitHub</title>
+<meta name="description" content="Cynefin Run, a browser game for learning the Cynefin framework, and Unruh Time, a small time tracker for Windows.">
+<link rel="canonical" href="https://tschaena.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tschaena.github.io/">
+<meta property="og:title" content="Jan Hutter: projects on GitHub">
+<meta property="og:description" content="Cynefin Run, a browser game for learning the Cynefin framework, and Unruh Time, a small time tracker for Windows.">
+<meta property="og:image" content="https://tschaena.github.io/media/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cynefin Run, a browser game, and Unruh Time, a time tracker for Windows">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#24110a">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <h1>Jan Hutter</h1>
+  <p>My projects on GitHub. All of them are open source.</p>
+  <nav aria-label="Projects">
+    <ul class="index">
+      <li class="cynefin-run"><a href="#cynefin-run"><b>Cynefin Run</b> <span>A learning game. Play it in the browser.</span></a></li>
+      <li class="unruh-time"><a href="#unruh-time"><b>Unruh Time</b> <span>A time tracker for Windows. Source code only.</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Project: Cynefin Run -->
+  <section class="project cynefin-run" id="cynefin-run" aria-labelledby="cynefin-run-title">
+    <div class="inner">
+      <div class="head">
+        <h2 id="cynefin-run-title">Cynefin Run</h2>
+        <p class="what">A retro jump-and-run for learning the Cynefin framework.</p>
+      </div>
+      <div class="media">
+        <a class="video" href="https://www.youtube.com/watch?v=QKzi8cohmH8" data-youtube="QKzi8cohmH8" data-title="Cynefin Run video">
+          <img src="media/cynefin-run.jpg" width="1280" height="720" alt="A blocky figure runs along a crumbling path above glowing lava, past signs that say “All normal”.">
+          <span class="play">Watch the video <small>(loads from YouTube)</small></span>
+        </a>
+      </div>
+      <div class="body">
+        <p>Cynefin, created by Dave Snowden, sorts situations into domains such as clear, complicated, complex and chaotic. Each calls for a different response.</p>
+        <p>The game has five levels and four tools. Only one tool really fits each level, and with the wrong one the level fights back. A short debrief then explains what the situation was.</p>
+        <p class="facts">Runs in any modern browser, on desktop or phone. No account or install needed.</p>
+        <p class="actions">
+          <a class="button" href="https://tschaena.github.io/cynefin-run/">Play in your browser</a>
+          <a href="https://github.com/tschaena/cynefin-run">Code on GitHub</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project: Unruh Time -->
+  <section class="project unruh-time" id="unruh-time" aria-labelledby="unruh-time-title">
+    <div class="inner">
+      <div class="head">
+        <h2 id="unruh-time-title">Unruh Time</h2>
+        <p class="what">A small personal time tracker for Windows.</p>
+      </div>
+      <div class="media">
+        <div class="anim" data-gif="media/unruh-time.gif" data-still="media/unruh-time-still.png">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="media/unruh-time-still.png">
+            <img src="media/unruh-time.gif" width="1002" height="629" alt="Demo of the app: a task that started 15 minutes ago is created, then the journal and the report are shown.">
+          </picture>
+        </div>
+        <p class="note"><a href="https://github.com/tschaena/unruh-time/blob/main/docs/features.gif">Longer demo on GitHub</a> (GIF, 2 minutes)</p>
+      </div>
+      <div class="body">
+        <p>Plan tasks in named phases, track time against them, and compare planned with actual time. A global hotkey switches tasks, and the app asks what to do with the time you were away.</p>
+        <p>Your data stays on your computer, in one SQLite file. No account, no cloud, no telemetry.</p>
+        <p class="facts"><strong>No installer, no support.</strong> I wrote it for my own use and share the code. You build it yourself on 64-bit Windows with the .NET 10 SDK.</p>
+        <p class="actions">
+          <a class="button" href="https://github.com/tschaena/unruh-time">Get the code on GitHub</a>
+          <a href="https://github.com/tschaena/unruh-time#build">How to build it</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bottom">
+  <p>Jan Hutter</p>
+  <ul>
+    <li><a href="https://github.com/tschaena">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/janhutter/">LinkedIn</a></li>
+    <li><a href="https://www.youtube.com/@tschaena">YouTube</a></li>
+    <li><a href="https://colearn.social/@janhutter" rel="me">Mastodon</a></li>
+  </ul>
+</footer>
+
+</body>
+</html>
